@@ -1,207 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TRADE WITH SUDHARSHAN
- </title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trade with Gautam jha 
+</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        body {
-            background-color: #000;
-            color: #fff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 15px;
-        }
+    body {
+      background: radial-gradient(circle at 85% 20%, rgba(15, 76, 92, 0.35), transparent 45%),
+                  radial-gradient(circle at 15% 80%, rgba(15, 76, 92, 0.25), transparent 45%),
+                  #0d1114;
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 28px 16px 40px;
+    }
 
-        .container {
-            width: 100%;
-            max-width: 420px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 15px;
-        }
+    .container {
+      max-width: 440px;
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
 
-        /* Profile Image Wrapper */
-        .profile-container {
-            width: 170px;
-            height: 170px;
-            border-radius: 50%;
-            border: 3px solid #fff;
-            overflow: hidden;
-            box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
-            margin-bottom: 5px;
-        }
+    /* Top Brand Title */
+    .brand-title {
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      letter-spacing: 2.5px;
+      font-weight: 600;
+      color: #f3f4f6;
+      margin-bottom: 24px;
+    }
 
-        .profile-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+    /* Circular Profile Image with Cyan Glow Ring */
+    .profile-ring {
+      width: 185px;
+      height: 185px;
+      border-radius: 50%;
+      padding: 5px;
+      background: linear-gradient(135deg, #17b6c7, #0c5d69);
+      box-shadow: 0 0 28px rgba(23, 182, 199, 0.35);
+      margin-bottom: 26px;
+    }
 
-        /* Title Box */
-        .title-box {
-            width: 100%;
-            border: 1.5px solid #fff;
-            border-radius: 8px;
-            padding: 12px 10px;
-            font-size: 20px;
-            font-weight: bold;
-            font-family: 'Georgia', serif;
-            letter-spacing: 0.5px;
-        }
+    .profile-ring img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
 
-        /* Call To Action Button */
-        .btn-join {
-            width: 100%;
-            padding: 14px 10px;
-            background: linear-gradient(180deg, #1b75bc 0%, #004080 100%);
-            border: 1.5px solid #fff;
-            border-radius: 4px;
-            color: #fff;
-            font-size: 17px;
-            font-weight: bold;
-            text-decoration: none;
-            display: block;
-            box-shadow: 0 4px 15px rgba(0, 102, 204, 0.4);
-            letter-spacing: 0.5px;
-        }
+    /* Top Subheading */
+    .subtitle {
+      font-size: 16px;
+      line-height: 1.45;
+      letter-spacing: 0.8px;
+      font-weight: 400;
+      color: #e5e7eb;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
 
-        /* Click Here Pointer */
-        .click-here {
-            font-size: 26px;
-            font-weight: 800;
-            color: #38b6ff;
-            margin: 2px 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-        }
+    /* Bold Main Heading */
+    .main-heading {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      line-height: 1.15;
+    }
 
-        /* Features Main Card */
-        .features-card {
-            width: 100%;
-            background-color: #080808;
-            border: 1px solid #222;
-            border-radius: 16px;
-            padding: 20px 15px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-            box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
-            text-align: left;
-        }
+    /* Description */
+    .description {
+      font-size: 15px;
+      line-height: 1.45;
+      letter-spacing: 0.6px;
+      font-weight: 400;
+      color: #d1d5db;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      max-width: 390px;
+    }
 
-        .feature-item {
-            font-size: 15px;
-            font-weight: 600;
-        }
+    /* Single Teal CTA Button with White Border */
+    .telegram-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 390px;
+      background: linear-gradient(180deg, #157a85 0%, #0e5c66 100%);
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.25;
+      text-align: center;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 18px 24px;
+      border-radius: 999px;
+      border: 4px solid #ffffff;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
 
-        .stars {
-            color: #ff9900;
-            font-size: 16px;
-        }
+    .telegram-btn:hover {
+      filter: brightness(1.1);
+      transform: translateY(-2px);
+    }
 
-        /* Footer Tag Box */
-        .footer-box {
-            width: 100%;
-            border: 1.5px solid #fff;
-            border-radius: 6px;
-            padding: 10px;
-            font-size: 13px;
-            font-weight: bold;
-            line-height: 1.4;
-        }
+    .telegram-btn:active {
+      transform: scale(0.98);
+    }
 
-        /* Managed By Section (Clickable) */
-        .managed-by {
-            margin-top: 5px;
-            background-color: #0d131a;
-            border: 1.0px solid #1c2633;
-            border-radius: 12px;
-            padding: 10px 25px;
-            font-size: 14px;
-            color: #a0aab2;
-            width: 90%;
-            text-decoration: none;
-            display: block;
-            transition: 0.3s;
-        }
+    /* Bottom Trading Cards Preview */
+    .pairs-preview {
+      width: 100%;
+      max-width: 320px;
+      margin-top: 28px;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(20, 27, 33, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
 
-        .managed-by:hover {
-            border-color: #38b6ff;
-        }
+    .pair-box {
+      background: rgba(15, 20, 25, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 10px 12px;
+      text-align: left;
+    }
 
-        .managed-by span {
-            color: #38b6ff;
-            font-weight: bold;
-        }
-    </style>
+    .pair-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #f3f4f6;
+      margin-bottom: 4px;
+    }
+
+    .pair-tag-sell {
+      font-size: 12px;
+      font-weight: 700;
+      color: #ef4444;
+      letter-spacing: 0.5px;
+    }
+
+    .pair-tag-blue {
+      font-size: 12px;
+      font-weight: 700;
+      color: #3b82f6;
+      letter-spacing: 0.5px;
+    }
+  </style>
 </head>
 <body>
 
-    <div class="container">
-        <!-- Profile Image -->
-        <div class="profile-container">
-            <img src="https://i.ibb.co/TBLwrSLt/IF8-QTsv-Bv-RQowv-Cy-Wi-D7v6-Ex-Vu7bk9j-Gbuncj-C6-O3-Ai-OH2c-Lw-Mr-Q4-Uk-Vvt-EUXHo-Qoz-NNgt3-G1x-HFah-JRSr.jpg" alt="Trade with Gautam Jha">
-        </div>
+  <div class="container">
+    <!-- Top Title -->
+    <div class="brand-title">Trade with Gautam jha
+</div>
 
-        <!-- Channel Title -->
-        <div class="title-box">
-            TRADE WITH SUDHARSHAN
-        </div>
-
-        <!-- Button with Click Event Tracking -->
-        <a href="https://t.me/+j42fm_wx-ngyYmRl" class="btn-join" target="_blank" onclick="fbq('track', 'Lead');">
-            JOIN NOW - FREE SIGNALS
-        </a>
-
-        <!-- Click Here Text -->
-        <div class="click-here">
-            Click Here 👆
-        </div>
-
-        <!-- Content Card -->
-        <div class="features-card">
-            <div class="feature-item">
-                📌 India No.1 Telegram Channel <span class="stars">★★★★★</span>
-            </div>
-            <div class="feature-item">
-                🚀 8 Years Experience Of Market
-            </div>
-            <div class="feature-item">
-                ✅ Risk Management
-            </div>
-            <div class="feature-item">
-                🎯 Accuracy More Then 90%
-            </div>
-            <div class="feature-item">
-                📊 Every Day Nifty50 Volume Research Levels
-            </div>
-        </div>
-
-        <!-- Sub Footer Box -->
-        <div class="footer-box">
-            🗿 No Paid Promotions • No Fake Calls • 100% Transparent Performance
-        </div>
-
-        <!-- Managed By Badge (Linked) -->
-        <a href="https://t.me/+jViKIQmWTLFmNjNl" class="managed-by" target="_blank">
-            Managed by <span>Ai ads agency</span>
-        </a>
+    <!-- Profile Image (Apni photo ka link/file name yahan dalein) -->
+    <div class="profile-ring">
+      <img src="https://i.ibb.co/WWS8wB25/vx-KQu-Tj-QOVl73qgedt-G8n1l9g-Obu-PUvu-D2n5-I1y-Gh-Wf-Akj-CD73ah-Di0-Rb-Zj5zz1d-Ff-It-USH-Yyp-D0v9-F5zm.jpg" alt="Learn With Gautam" />
     </div>
+
+    <!-- Subtitle -->
+    <p class="subtitle">
+      TAKE YOUR TRADING KNOWLEDGE TO THE NEXT LEVEL
+    </p>
+
+    <!-- Main Heading -->
+    <h1 class="main-heading">Trade with Gautam jha 
+</h1>
+
+    <!-- Description -->
+    <p class="description">
+      DISCOVER TRADING CONCEPTS, UNDERSTAND MARKET TRENDS, AND EXPAND YOUR KNOWLEDGE OF TECHNICAL ANALYSIS.
+    </p>
+
+    <!-- Single Telegram Button (Apna Telegram link href mein dalein) -->
+    <a href="https://t.me/+ig2KGxYEznI5YmUx" target="_blank" rel="noopener noreferrer" class="telegram-btn">
+      JOIN OUR TELEGRAM CHANNEL
+    </a>
+
+    <!-- Bottom Pairs Box (Agar nahi chahiye toh is div ko hata sakte hain) -->
+    <div class="pairs-preview">
+      <div class="pair-box">
+        <div class="pair-title">BTC/USD</div>
+        <div class="pair-tag-sell">1SELL</div>
+      </div>
+      <div class="pair-box">
+        <div class="pair-title">ETH/USD</div>
+        <div class="pair-tag-blue">1SELL2</div>
+      </div>
+    </div>
+  </div>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -212,11 +225,11 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1689751196029247');
+fbq('init', '1872729230589457');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1689751196029247&ev=PageView&noscript=1"
+src="https://www.facebook.com/tr?id=1872729230589457&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 </body>
